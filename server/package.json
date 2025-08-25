@@ -1,0 +1,1 @@
+{"name":"revolt-voice-server","private":true,"type":"module","scripts":{"dev":"node index.js","start":"NODE_ENV=production node index.js"},"dependencies":{"@google/genai":"^0.13.0","@google/generative-ai":"^0.24.1","cors":"^2.8.5","dotenv":"^16.4.5","express":"^4.19.2","ws":"^8.18.0"}}
